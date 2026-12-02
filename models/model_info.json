@@ -1,0 +1,11 @@
+{
+  "leaf_disease_model": {
+    "synthetic_test_accuracy": 1.0,
+    "training_images": 672,
+    "test_images": 168
+  },
+  "irrigation_model": {
+    "synthetic_test_accuracy": 0.9992,
+    "synthetic_sensor_rows": 6000
+  }
+}
